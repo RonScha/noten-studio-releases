@@ -1,6 +1,6 @@
 {
-  "version": "0.4.1",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/RonScha/noten-studio-releases/releases/download/v0.4.1/noten-studio-0.4.1.apk",
-  "notes": "Neu: Ladebildschirm mit drehendem Ring beim Start, kleineres Logo und kleinere Versionsnummer, Beenden-Symbol wird auf allen Handys richtig angezeigt."
+  "version": "0.4.3",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/RonScha/noten-studio-releases/releases/download/v0.4.3/noten-studio-0.4.3.apk",
+  "notes": "Neu: Logo und Version links vor dem Titel, automatischer Update-Knopf neben dem Ausschalter, App von 39 auf 32 MB verkleinert."
 }
