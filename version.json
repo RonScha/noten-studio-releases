@@ -2,5 +2,5 @@
     "version":  "0.4.6",
     "versionCode":  10,
     "apkUrl":  "https://github.com/RonScha/noten-studio-releases/releases/download/v0.4.6/noten-studio-0.4.6.apk",
-    "notes":  "Neu: Die Update-Installation laesst sich nach einem Abbruch erneut starten, die Play-Protect-Abfrage bleibt stehen. Standardordner Dokumente/Noten Studio."
+    "notes":  "Neu: Die Update-Installation lässt sich nach einem Abbruch erneut starten, die Play-Protect-Abfrage bleibt stehen. Standardordner Dokumente/Noten Studio."
 }
