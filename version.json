@@ -1,6 +1,6 @@
-﻿{
-    "version":  "0.4.4",
-    "versionCode":  8,
-    "apkUrl":  "https://github.com/RonScha/noten-studio-releases/releases/download/v0.4.4/noten-studio-0.4.4.apk",
-    "notes":  "Neu: Download mit Fortschrittsanzeige und Zeitgrenze. Nach Beenden zeigt die App beim Zurückkehren wieder den Ladebildschirm."
+{
+  "version": "0.4.4",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/RonScha/noten-studio-releases/releases/download/v0.4.4/noten-studio-0.4.4.apk",
+  "notes": "Neu: Download mit Fortschrittsanzeige und Zeitgrenze. Nach Beenden zeigt die App beim Zurückkehren wieder den Ladebildschirm."
 }
